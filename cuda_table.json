@@ -1,0 +1,299 @@
+{
+    "cuda_toolkits": [
+        {
+            "version": "CUDA 13.0 Update 2",
+            "linux_min_driver": "580.95.05",
+            "windows_min_driver": null
+        },
+        {
+            "version": "CUDA 13.0 Update 1",
+            "linux_min_driver": "580.82.07",
+            "windows_min_driver": null
+        },
+        {
+            "version": "CUDA 13.0 GA",
+            "linux_min_driver": "580.65.06",
+            "windows_min_driver": null
+        },
+        {
+            "version": "CUDA 12.9 Update 1",
+            "linux_min_driver": "575.57.08",
+            "windows_min_driver": "576.57"
+        },
+        {
+            "version": "CUDA 12.9 GA",
+            "linux_min_driver": "575.51.03",
+            "windows_min_driver": "576.02"
+        },
+        {
+            "version": "CUDA 12.8 Update 1",
+            "linux_min_driver": "570.124.06",
+            "windows_min_driver": "572.61"
+        },
+        {
+            "version": "CUDA 12.8 GA",
+            "linux_min_driver": "570.26",
+            "windows_min_driver": "570.65"
+        },
+        {
+            "version": "CUDA 12.6 Update 3",
+            "linux_min_driver": "560.35.05",
+            "windows_min_driver": "561.17"
+        },
+        {
+            "version": "CUDA 12.6 Update 2",
+            "linux_min_driver": "560.35.03",
+            "windows_min_driver": "560.94"
+        },
+        {
+            "version": "CUDA 12.6 Update 1",
+            "linux_min_driver": "560.35.03",
+            "windows_min_driver": "560.94"
+        },
+        {
+            "version": "CUDA 12.6 GA",
+            "linux_min_driver": "560.28.03",
+            "windows_min_driver": "560.76"
+        },
+        {
+            "version": "CUDA 12.5 Update 1",
+            "linux_min_driver": "555.42.06",
+            "windows_min_driver": "555.85"
+        },
+        {
+            "version": "CUDA 12.5 GA",
+            "linux_min_driver": "555.42.02",
+            "windows_min_driver": "555.85"
+        },
+        {
+            "version": "CUDA 12.4 Update 1",
+            "linux_min_driver": "550.54.15",
+            "windows_min_driver": "551.78"
+        },
+        {
+            "version": "CUDA 12.4 GA",
+            "linux_min_driver": "550.54.14",
+            "windows_min_driver": "551.61"
+        },
+        {
+            "version": "CUDA 12.3 Update 1",
+            "linux_min_driver": "545.23.08",
+            "windows_min_driver": "546.12"
+        },
+        {
+            "version": "CUDA 12.3 GA",
+            "linux_min_driver": "545.23.06",
+            "windows_min_driver": "545.84"
+        },
+        {
+            "version": "CUDA 12.2 Update 2",
+            "linux_min_driver": "535.104.05",
+            "windows_min_driver": "537.13"
+        },
+        {
+            "version": "CUDA 12.2 Update 1",
+            "linux_min_driver": "535.86.09",
+            "windows_min_driver": "536.67"
+        },
+        {
+            "version": "CUDA 12.2 GA",
+            "linux_min_driver": "535.54.03",
+            "windows_min_driver": "536.25"
+        },
+        {
+            "version": "CUDA 12.1 Update 1",
+            "linux_min_driver": "530.30.02",
+            "windows_min_driver": "531.14"
+        },
+        {
+            "version": "CUDA 12.1 GA",
+            "linux_min_driver": "530.30.02",
+            "windows_min_driver": "531.14"
+        },
+        {
+            "version": "CUDA 12.0 Update 1",
+            "linux_min_driver": "525.85.12",
+            "windows_min_driver": "528.33"
+        },
+        {
+            "version": "CUDA 12.0 GA",
+            "linux_min_driver": "525.60.13",
+            "windows_min_driver": "527.41"
+        },
+        {
+            "version": "CUDA 11.8 GA",
+            "linux_min_driver": "520.61.05",
+            "windows_min_driver": "520.06"
+        },
+        {
+            "version": "CUDA 11.7 Update 1",
+            "linux_min_driver": "515.48.07",
+            "windows_min_driver": "516.31"
+        },
+        {
+            "version": "CUDA 11.7 GA",
+            "linux_min_driver": "515.43.04",
+            "windows_min_driver": "516.01"
+        },
+        {
+            "version": "CUDA 11.6 Update 2",
+            "linux_min_driver": "510.47.03",
+            "windows_min_driver": "511.65"
+        },
+        {
+            "version": "CUDA 11.6 Update 1",
+            "linux_min_driver": "510.47.03",
+            "windows_min_driver": "511.65"
+        },
+        {
+            "version": "CUDA 11.6 GA",
+            "linux_min_driver": "510.39.01",
+            "windows_min_driver": "511.23"
+        },
+        {
+            "version": "CUDA 11.5 Update 2",
+            "linux_min_driver": "495.29.05",
+            "windows_min_driver": "496.13"
+        },
+        {
+            "version": "CUDA 11.5 Update 1",
+            "linux_min_driver": "495.29.05",
+            "windows_min_driver": "496.13"
+        },
+        {
+            "version": "CUDA 11.5 GA",
+            "linux_min_driver": "495.29.05",
+            "windows_min_driver": "496.04"
+        },
+        {
+            "version": "CUDA 11.4 Update 4",
+            "linux_min_driver": "470.82.01",
+            "windows_min_driver": "472.50"
+        },
+        {
+            "version": "CUDA 11.4 Update 3",
+            "linux_min_driver": "470.82.01",
+            "windows_min_driver": "472.50"
+        },
+        {
+            "version": "CUDA 11.4 Update 2",
+            "linux_min_driver": "470.57.02",
+            "windows_min_driver": "471.41"
+        },
+        {
+            "version": "CUDA 11.4 Update 1",
+            "linux_min_driver": "470.57.02",
+            "windows_min_driver": "471.41"
+        },
+        {
+            "version": "CUDA 11.4.0 GA",
+            "linux_min_driver": "470.42.01",
+            "windows_min_driver": "471.11"
+        },
+        {
+            "version": "CUDA 11.3.1 Update 1",
+            "linux_min_driver": "465.19.01",
+            "windows_min_driver": "465.89"
+        },
+        {
+            "version": "CUDA 11.3.0 GA",
+            "linux_min_driver": "465.19.01",
+            "windows_min_driver": "465.89"
+        },
+        {
+            "version": "CUDA 11.2.2 Update 2",
+            "linux_min_driver": "460.32.03",
+            "windows_min_driver": "461.33"
+        },
+        {
+            "version": "CUDA 11.2.1 Update 1",
+            "linux_min_driver": "460.32.03",
+            "windows_min_driver": "461.09"
+        },
+        {
+            "version": "CUDA 11.2.0 GA",
+            "linux_min_driver": "460.27.03",
+            "windows_min_driver": "460.82"
+        },
+        {
+            "version": "CUDA 11.1.1 Update 1",
+            "linux_min_driver": "455.32",
+            "windows_min_driver": "456.81"
+        },
+        {
+            "version": "CUDA 11.1 GA",
+            "linux_min_driver": "455.23",
+            "windows_min_driver": "456.38"
+        },
+        {
+            "version": "CUDA 11.0.3 Update 1",
+            "linux_min_driver": "450.51.06",
+            "windows_min_driver": "451.82"
+        },
+        {
+            "version": "CUDA 11.0.2 GA",
+            "linux_min_driver": "450.51.05",
+            "windows_min_driver": "451.48"
+        },
+        {
+            "version": "CUDA 11.0.1 RC",
+            "linux_min_driver": "450.36.06",
+            "windows_min_driver": "451.22"
+        },
+        {
+            "version": "CUDA 10.2.89",
+            "linux_min_driver": "440.33",
+            "windows_min_driver": "441.22"
+        },
+        {
+            "version": "CUDA 10.1 (10.1.105 general release, and updates)",
+            "linux_min_driver": "418.39",
+            "windows_min_driver": "418.96"
+        },
+        {
+            "version": "CUDA 10.0.130",
+            "linux_min_driver": "410.48",
+            "windows_min_driver": "411.31"
+        },
+        {
+            "version": "CUDA 9.2 (9.2.148 Update 1)",
+            "linux_min_driver": "396.37",
+            "windows_min_driver": "398.26"
+        },
+        {
+            "version": "CUDA 9.2 (9.2.88)",
+            "linux_min_driver": "396.26",
+            "windows_min_driver": "397.44"
+        },
+        {
+            "version": "CUDA 9.1 (9.1.85)",
+            "linux_min_driver": "390.46",
+            "windows_min_driver": "391.29"
+        },
+        {
+            "version": "CUDA 9.0 (9.0.76)",
+            "linux_min_driver": "384.81",
+            "windows_min_driver": "385.54"
+        },
+        {
+            "version": "CUDA 8.0 (8.0.61 GA2)",
+            "linux_min_driver": "375.26",
+            "windows_min_driver": "376.51"
+        },
+        {
+            "version": "CUDA 8.0 (8.0.44)",
+            "linux_min_driver": "367.48",
+            "windows_min_driver": "369.30"
+        },
+        {
+            "version": "CUDA 7.5 (7.5.16)",
+            "linux_min_driver": "352.31",
+            "windows_min_driver": "353.66"
+        },
+        {
+            "version": "CUDA 7.0 (7.0.28)",
+            "linux_min_driver": "346.46",
+            "windows_min_driver": "347.62"
+        }
+    ]
+}
